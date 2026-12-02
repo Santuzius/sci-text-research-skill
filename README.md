@@ -4,7 +4,7 @@ An agent skill for finding, obtaining and reading the sources behind a scientifi
 
 Written for Claude Code; the `SKILL.md` format is also read by other agents.
 
-Companion skills: [sci-text-review](https://github.com/Santuzius/sci-text-review-skill) checks the text against the sources, [temp-files-management](https://github.com/Santuzius/temp-files-management-skill) defines where downloaded papers and text extractions go.
+Companion skills: [sci-text-writing](https://github.com/Santuzius/sci-text-writing-skill) checks the text against the sources, [temp-files-management](https://github.com/Santuzius/temp-files-management-skill) defines where downloaded papers and text extractions go.
 
 ## Installation
 
