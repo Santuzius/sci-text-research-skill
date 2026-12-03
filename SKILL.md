@@ -10,7 +10,7 @@ A citation is only as good as the passage behind it. Research for a scientific t
 ## Before searching
 
 - **Reuse first.** Search the existing bibliography before looking for anything new: as many sources as necessary, as few as possible. A source the text already cites is the best candidate for the next claim too.
-- **Check the local copies.** The author's reference manager usually holds the full texts (the bibliography's `file` field points to them). Keep text extractions in `<temporary files>/sources/`; if a skill for managing temporary files is available, follow its layout and extraction steps.
+- **Check the local copies.** The author's reference manager (e.g. Zotero) usually holds the full texts (the bibliography's `file` field points to them). Keep text extractions in `<temporary files>/sources/`; if a skill for managing temporary files is available, follow its layout and extraction steps.
 
 ## Finding papers
 
