@@ -14,7 +14,7 @@ A citation is only as good as the passage behind it. Research for a scientific t
 
 ## Finding papers
 
-- Search with two engines in the same turn: a general web search and a metasearch engine that reaches publisher pages (ScienceDirect, IEEE Xplore, Springer, Sage, ACL Anthology). Use English queries and ask for enough results (around 15) to see past mirrors and aggregators; a general web search often returns about ten links, many of them arXiv mirrors.
+- Search with two engines in the same turn: a general web search and a metasearch engine (e.g. SearXNG) that reaches publisher pages (ScienceDirect, IEEE Xplore, Springer, Sage, ACL Anthology). Use English queries and ask for enough results (around 15) to see past mirrors and aggregators; a general web search often returns about ten links, many of them arXiv mirrors.
 - Open preprints by their arXiv ID with dedicated tools where available. With an arXiv MCP server that is `download_paper`, then `get_paper_outline` and `read_paper_section` for the full text, `list_paper_latex_sections` and `get_paper_latex_section` for the LaTeX source, and `citation_graph` for references.
 - Avoid arXiv's own search API for broad queries; it is often overloaded. Tools such as `search_papers` and `get_abstract` use it: use `search_papers` only for field-scoped queries (`cat:cs.LG AND au:"Hinton"`) or date filters. On rate limits, timeouts or a "degraded" status, stop calling them for the session, say so once and continue with web search plus the ID-based tools. Semantic search over a local paper store covers downloaded papers only.
 - Journal papers (IEEE, Elsevier, Springer) come from the publisher or the author's copy, not from arXiv unless a preprint exists.
